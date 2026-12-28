@@ -1,0 +1,10 @@
+:root{--royal:#2b1a6b;--gold:#e0b64f}
+body{background:#f4f1fb}[data-bs-theme=dark] body{background:#120d27}
+nav{background:linear-gradient(90deg,var(--royal),#4a2a9c)}
+nav a{color:#fff;margin:0 8px;text-decoration:none}
+.brand{color:var(--gold);font:700 1.6rem Georgia}
+main{max-width:920px}h2,h3{font-family:Georgia,serif}
+.card{border-radius:14px;box-shadow:0 4px 14px #2b1a6b22}
+.btn,.btn:hover{background:var(--gold);color:#1d1147;font-weight:600}
+.btn:hover{filter:brightness(1.08)}
+section a{margin-right:12px}svg{width:100%;max-height:320px}
